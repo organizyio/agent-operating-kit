@@ -8,15 +8,15 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
-	agy "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/agy"
-	claude "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/claude"
-	codex "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/codex"
-	cursor "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/cursor"
-	gemini "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/gemini"
-	hermes "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/hermes"
-	openclaw "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/openclaw"
-	opencode "github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/opencode"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
+	agy "github.com/organizyio/agent-operating-kit/internal/nativeadapters/agy"
+	claude "github.com/organizyio/agent-operating-kit/internal/nativeadapters/claude"
+	codex "github.com/organizyio/agent-operating-kit/internal/nativeadapters/codex"
+	cursor "github.com/organizyio/agent-operating-kit/internal/nativeadapters/cursor"
+	gemini "github.com/organizyio/agent-operating-kit/internal/nativeadapters/gemini"
+	hermes "github.com/organizyio/agent-operating-kit/internal/nativeadapters/hermes"
+	openclaw "github.com/organizyio/agent-operating-kit/internal/nativeadapters/openclaw"
+	opencode "github.com/organizyio/agent-operating-kit/internal/nativeadapters/opencode"
 )
 
 type adapterCase struct {

@@ -16,9 +16,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector/providers"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/connector"
+	"github.com/organizyio/agent-operating-kit/internal/connector/providers"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 )
 
 const pinnedOrigin = "https://api.github.com"

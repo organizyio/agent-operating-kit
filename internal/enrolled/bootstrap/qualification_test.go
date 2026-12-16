@@ -18,13 +18,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/authority"
-	codex "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/codex"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/collectors"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/authority"
+	codex "github.com/organizyio/agent-operating-kit/internal/enrolled/codex"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage/collectors"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 )
 
 type qualificationTestAnchor struct {

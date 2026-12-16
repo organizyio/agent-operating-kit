@@ -3,7 +3,7 @@
 // import cycle.
 package v2
 
-import "github.com/ArmanAvanesyan/agent-operating-kit/internal/hostprotocol"
+import "github.com/organizyio/agent-operating-kit/internal/hostprotocol"
 
 const Version = hostprotocol.Version
 const MaxFrameBytes = hostprotocol.MaxFrameBytes

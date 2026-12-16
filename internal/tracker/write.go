@@ -16,9 +16,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/connector"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
 )
 
 // WriteRequest is produced only by a typed provider builder. Body, path and

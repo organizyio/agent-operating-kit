@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 	"path/filepath"
 	"sort"
 	"strings"

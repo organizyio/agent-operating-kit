@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/install"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/install"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 func runInstall(args []string, stdout, stderr io.Writer) (int, error) {

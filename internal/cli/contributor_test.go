@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/task"
+	"github.com/organizyio/agent-operating-kit/internal/task"
 )
 
 func TestCLIHooksAndImport(t *testing.T) {

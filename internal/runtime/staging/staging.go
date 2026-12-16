@@ -19,7 +19,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
 )
 
 const (

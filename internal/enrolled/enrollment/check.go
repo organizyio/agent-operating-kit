@@ -16,9 +16,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/bootstrap"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/bootstrap"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 const checkPurpose = "codex-github-first-live-run"

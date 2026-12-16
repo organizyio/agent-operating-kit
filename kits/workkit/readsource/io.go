@@ -5,7 +5,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 )
 
 func Hash(b []byte) string { return engine.Hash(b) }

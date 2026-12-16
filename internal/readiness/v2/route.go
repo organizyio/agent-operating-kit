@@ -12,9 +12,9 @@ import (
 	"io"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	legacy "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	legacy "github.com/organizyio/agent-operating-kit/internal/readiness"
 )
 
 const Version = "aok-readiness/v2"

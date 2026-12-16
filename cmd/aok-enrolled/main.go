@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/bootstrap"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/bootstrap"
 )
 
 // Set at build time with -ldflags '-X main.compiledRootSHA256=<root digest>'.

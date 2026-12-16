@@ -152,8 +152,8 @@ Templates live under [`packaging/`](../packaging/); the regenerator also writes
 
 | Channel | Same-repo path | How to install |
 |---|---|---|
-| Scoop | `bucket/aok.json` | `scoop bucket add aok https://github.com/ArmanAvanesyan/agent-operating-kit` then `scoop install aok` |
-| Homebrew | `packaging/homebrew/aok.rb` | `brew install --formula https://raw.githubusercontent.com/ArmanAvanesyan/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic `user/tap` deferred) |
+| Scoop | `bucket/aok.json` | `scoop bucket add aok https://github.com/organizyio/agent-operating-kit` then `scoop install aok` |
+| Homebrew | `packaging/homebrew/aok.rb` | `brew install --formula https://raw.githubusercontent.com/organizyio/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic `user/tap` deferred) |
 | winget | `packaging/winget/*.yaml` | Keep manifests in-repo; open a PR to `microsoft/winget-pkgs` when ready |
 
 ```bash

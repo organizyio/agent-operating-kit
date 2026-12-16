@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/collectors"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage/collectors"
 )
 
 var testAt = time.Date(2026, 10, 23, 12, 0, 0, 0, time.UTC)

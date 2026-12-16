@@ -9,8 +9,8 @@ import (
 	"io"
 	"regexp"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
 )
 
 var ErrBundleTooLarge = errors.New("native bundle exceeds 4 MiB")

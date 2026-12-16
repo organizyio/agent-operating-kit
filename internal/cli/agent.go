@@ -6,7 +6,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
 )
 
 func runAgent(args []string, stdout, stderr io.Writer) (int, error) {

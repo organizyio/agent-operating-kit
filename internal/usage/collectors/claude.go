@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 func claudeFrame(raw json.RawMessage, b usage.Binding, p usage.Policy, received time.Time, ex *usage.Export, report *usage.Report) {

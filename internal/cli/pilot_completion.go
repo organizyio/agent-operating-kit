@@ -6,13 +6,13 @@ import (
 	"io"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot/experiment"
-	workflow "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/pilot/experiment"
+	workflow "github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // Service enrollments are installed by an external protected embedding. CLI

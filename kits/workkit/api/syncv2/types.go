@@ -2,10 +2,10 @@
 package syncv2
 
 import (
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	y "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/syncv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	y "github.com/organizyio/agent-operating-kit/kits/workkit/api/syncv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 )
 
 const Version = "workkit-sync/v2"

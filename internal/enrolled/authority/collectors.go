@@ -2,9 +2,9 @@ package authority
 
 import (
 	"context"
-	codexcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/codex"
-	githubcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/github"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	codexcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/codex"
+	githubcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/github"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"time"
 )
 

@@ -1,9 +1,9 @@
 package v2
 
 import (
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/readiness"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"strings"
 	"testing"
 	"time"

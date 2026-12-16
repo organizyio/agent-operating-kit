@@ -3,8 +3,8 @@ package workkit
 import (
 	"context"
 	"errors"
-	a "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/accessv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	a "github.com/organizyio/agent-operating-kit/kits/workkit/api/accessv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 	"io"
 	"net/http"
 	"net/url"

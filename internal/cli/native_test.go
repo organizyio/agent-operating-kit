@@ -8,10 +8,10 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/cursor"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeparse"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapters/cursor"
+	"github.com/organizyio/agent-operating-kit/internal/nativeparse"
 )
 
 type cliNativeFixture struct{}

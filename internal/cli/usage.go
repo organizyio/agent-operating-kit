@@ -10,11 +10,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/collectors"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage/collectors"
 )
 
 func runUsage(args []string, stdout, stderr io.Writer) (int, error) {

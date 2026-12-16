@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	legacy "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	legacy "github.com/organizyio/agent-operating-kit/internal/readiness"
 )
 
 func readyV2FixtureReport(t *testing.T, route Route, manifestSHA string) legacy.Report {

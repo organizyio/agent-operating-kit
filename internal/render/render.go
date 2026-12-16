@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/setup"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/setup"
 )
 
 func resolveTargets(raw string) ([]string, error) {

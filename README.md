@@ -8,6 +8,12 @@ actually uses.
 AOK is the source of truth. Tool-specific repositories and plugin formats are
 adapters or content packs, not separate operating models.
 
+[Development](DEVELOPMENT.md) · [Design](DESIGN.md) · [CLI flows](docs/ux/README.md) · [Spec Kit](docs/spec-kit.md) · [Support](SUPPORT.md)
+
+The canonical Go module is now `github.com/organizyio/agent-operating-kit`.
+Use this path for new builds from source. Existing release tags retain their
+original module declaration. Installed binaries need no changes.
+
 ## No-Terminal Install
 
 Use this path when you want the shortest route to a working install without
@@ -55,8 +61,8 @@ published manifests — no separate tap/bucket repo required (see
 
 | Channel | Install |
 |---|---|
-| Scoop | `scoop bucket add aok https://github.com/ArmanAvanesyan/agent-operating-kit` then `scoop install aok` (`bucket/aok.json`) |
-| Homebrew | `brew install --formula https://raw.githubusercontent.com/ArmanAvanesyan/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic tap deferred) |
+| Scoop | `scoop bucket add aok https://github.com/organizyio/agent-operating-kit` then `scoop install aok` (`bucket/aok.json`) |
+| Homebrew | `brew install --formula https://raw.githubusercontent.com/organizyio/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic tap deferred) |
 | winget | Manifests under `packaging/winget/`; submit to `microsoft/winget-pkgs` when ready |
 | PyPI | **Not planned** for the Go `aok` binary (wrong distribution model) |
 
@@ -73,7 +79,7 @@ Use this path when you are comfortable with the terminal and want a validated
 checkout. The developer CLI remains the Python entrypoint at `./scripts/aok`.
 
 ```bash
-git clone https://github.com/ArmanAvanesyan/agent-operating-kit.git
+git clone https://github.com/organizyio/agent-operating-kit.git
 cd agent-operating-kit
 ./scripts/aok codex setup
 ./scripts/aok validate
@@ -316,7 +322,7 @@ remains separate. See [project exploration and readiness](docs/project-explorati
 
 ## Repository Relationships
 
-- `ArmanAvanesyan/agent-operating-kit` is the canonical public project.
+- `organizyio/agent-operating-kit` is the canonical public project.
 - `claude-code-toolbox` is retired. AOK owns its Claude Code adapter assets
   and curated packs; no checkout or access to the old repository is required.
 - `ArmanAvanesyan/swarmd` remains separate. AOK integrates with it through MCP

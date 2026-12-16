@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
 )
 
 func runRuntimeAcceptance(t *testing.T, want int, args ...string) (string, string) {

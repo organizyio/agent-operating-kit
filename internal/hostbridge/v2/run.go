@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
 )
 
 // Scope is the protected exact binding required by the v2 readiness and

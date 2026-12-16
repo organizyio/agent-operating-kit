@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 )
 
 type SourceRequest struct{ Source, Format, AsOf string }

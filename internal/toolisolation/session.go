@@ -7,8 +7,8 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // Session is the parent-facing boundary. The protected caller supplies the

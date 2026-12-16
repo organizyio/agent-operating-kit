@@ -2,7 +2,7 @@ package sdk
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 )
 
 // DecodeProviderIdentity rejects duplicate keys and malformed JSON but permits

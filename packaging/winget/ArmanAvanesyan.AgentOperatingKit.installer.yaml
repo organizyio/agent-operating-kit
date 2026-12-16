@@ -7,7 +7,7 @@ Commands:
   - aok
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/ArmanAvanesyan/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-windows-amd64.exe
+    InstallerUrl: https://github.com/organizyio/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-windows-amd64.exe
     InstallerSha256: 83232B172B86AD241D41F91EAF0B1E553A9AE172CEE36E7AC188AEEFBB1A7B46
     NestedInstallerType: portable
 ManifestType: installer

@@ -7,12 +7,12 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	hostv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	hostv2 "github.com/organizyio/agent-operating-kit/internal/hostbridge/v2"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 type driverPolicyFile struct {

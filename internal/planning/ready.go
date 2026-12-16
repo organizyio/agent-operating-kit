@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 // Ready evaluates one plan against supplied, hash-bound evidence. It performs

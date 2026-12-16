@@ -12,14 +12,14 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/cli"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/authority"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/verifier"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/cli"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/authority"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/verifier"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 // PostRunRecords are signed operator inputs for the stages that follow a host

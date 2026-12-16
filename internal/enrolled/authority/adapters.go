@@ -7,14 +7,14 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot/experiment"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
-	workflow "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/pilot/experiment"
+	"github.com/organizyio/agent-operating-kit/internal/readiness"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
+	workflow "github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // Remote is assembled from protected, signed operator configuration. Bindings

@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 func TestDescribeCoversAllHostsAndKeepsLiveGatePending(t *testing.T) {

@@ -15,7 +15,7 @@ workflow content.
 7. `scripts/`: Python kit CLI (`scripts/aok`), install helpers, sync, and
    validation — the maintained source for contributors and kit logic.
 8. Distribution layer: Go `aok` binary (`cmd/aok`, module
-   `github.com/ArmanAvanesyan/agent-operating-kit`) built in release CI and
+   `github.com/organizyio/agent-operating-kit`) built in release CI and
    published on GitHub Releases so end-user `PATH` installs need neither
    Python nor Go on the device. See [cli-distribution.md](cli-distribution.md).
 

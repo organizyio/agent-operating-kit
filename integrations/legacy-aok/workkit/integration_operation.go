@@ -3,10 +3,10 @@ package workkit
 import (
 	"context"
 	"errors"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
-	i "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/integrationv1"
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/internal/writeback"
+	i "github.com/organizyio/agent-operating-kit/kits/workkit/api/integrationv1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 	"time"
 )
 

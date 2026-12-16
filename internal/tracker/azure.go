@@ -1,7 +1,7 @@
 package tracker
 
 import (
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 )
 
 type Azure struct{}

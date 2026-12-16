@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 // FindPackDirs returns sorted pack directory names under root/packs.

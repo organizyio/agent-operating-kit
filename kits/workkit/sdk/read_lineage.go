@@ -3,8 +3,8 @@ package sdk
 import (
 	"encoding/hex"
 	"errors"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 	"strings"
 	"time"
 )

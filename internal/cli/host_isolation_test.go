@@ -3,7 +3,7 @@ package cli
 import (
 	"bytes"
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/toolisolation"
+	"github.com/organizyio/agent-operating-kit/internal/toolisolation"
 	"os"
 	"path/filepath"
 	"strings"

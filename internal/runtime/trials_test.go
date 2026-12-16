@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot/experiment"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/selection"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/pilot/experiment"
+	"github.com/organizyio/agent-operating-kit/internal/selection"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 type trialCounter struct{ checks, budgets, launches int }

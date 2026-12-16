@@ -21,12 +21,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/anchorserver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/artifacts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/authority"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/verifier"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/anchorserver"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/artifacts"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/authority"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/verifier"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 const (

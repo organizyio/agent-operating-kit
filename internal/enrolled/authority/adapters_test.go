@@ -8,14 +8,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/codex"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/codex"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/readiness"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 func adapterFixture(t *testing.T, extra ...map[string]string) (*authorityFixture, *Remote, *Store) {

@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 )
 
 type rtFunc func(*http.Request) (*http.Response, error)

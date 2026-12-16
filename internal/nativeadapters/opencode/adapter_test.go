@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
 )
 
 func fixture(t *testing.T) []nativeadapter.File {

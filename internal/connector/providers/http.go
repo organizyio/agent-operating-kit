@@ -18,9 +18,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/connector"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 )
 
 // CredentialResolver resolves an opaque, protected authorization reference.

@@ -2,9 +2,9 @@
 package integrationv1
 
 import (
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	z "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/syncv2"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	z "github.com/organizyio/agent-operating-kit/kits/workkit/api/syncv2"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 )
 
 const Version = "workkit-integration/v1"

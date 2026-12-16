@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 	"path/filepath"
 	"testing"
 )

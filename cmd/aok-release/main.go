@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/releasebuild"
+	"github.com/organizyio/agent-operating-kit/internal/releasebuild"
 )
 
 func main() {

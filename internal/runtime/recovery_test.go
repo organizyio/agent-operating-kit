@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/testutil"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/testutil"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 )
 
 func recoveryAccountingFixture(t *testing.T) (*accounting.Store, usage.Policy, usage.Demand, time.Time) {

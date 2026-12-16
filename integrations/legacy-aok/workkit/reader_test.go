@@ -4,14 +4,14 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 )
 
 func temp(t *testing.T) string {

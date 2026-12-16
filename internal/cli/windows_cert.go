@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/windowscert"
+	"github.com/organizyio/agent-operating-kit/internal/windowscert"
 )
 
 func runWindowsPreservationEvaluate(args []string, stdout, stderr io.Writer) (int, error) {

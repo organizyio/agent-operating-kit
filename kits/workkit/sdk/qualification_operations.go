@@ -3,8 +3,8 @@ package sdk
 import (
 	"context"
 	"errors"
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 	"path/filepath"
 	"time"
 )

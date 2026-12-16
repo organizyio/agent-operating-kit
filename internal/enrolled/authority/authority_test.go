@@ -20,9 +20,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	runtimep7 "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	runtimep7 "github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 type authorityFixture struct {

@@ -26,7 +26,7 @@ local toolbox checkout. Old names below identify settings to migrate only.
 
 ## Migration Path
 
-1. Install AOK from `ArmanAvanesyan/agent-operating-kit`.
+1. Install AOK from `organizyio/agent-operating-kit`.
 2. Enable the Claude Code adapter assets from AOK instead of cloning the old
    toolbox as the source of truth.
 3. For existing Claude Code projects, keep current enabled plugin names while

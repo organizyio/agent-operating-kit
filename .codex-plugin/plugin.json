@@ -6,8 +6,8 @@
     "name": "Arman Avanesyan",
     "url": "https://github.com/ArmanAvanesyan"
   },
-  "homepage": "https://github.com/ArmanAvanesyan/agent-operating-kit",
-  "repository": "https://github.com/ArmanAvanesyan/agent-operating-kit",
+  "homepage": "https://github.com/organizyio/agent-operating-kit",
+  "repository": "https://github.com/organizyio/agent-operating-kit",
   "license": "MIT",
   "keywords": [
     "codex",
@@ -33,7 +33,7 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/ArmanAvanesyan/agent-operating-kit",
+    "websiteURL": "https://github.com/organizyio/agent-operating-kit",
     "defaultPrompt": [
       "Initialize this repo with the agent operating kit.",
       "Create a task packet from this GitHub issue.",

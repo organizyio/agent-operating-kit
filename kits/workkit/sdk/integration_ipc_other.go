@@ -4,7 +4,7 @@ package sdk
 
 import (
 	"context"
-	i "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/integrationv1"
+	i "github.com/organizyio/agent-operating-kit/kits/workkit/api/integrationv1"
 )
 
 func (s *Service) ServeIntegration(context.Context, string, string, string, string) (i.Report, error) {

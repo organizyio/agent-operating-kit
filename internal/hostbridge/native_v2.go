@@ -8,9 +8,9 @@ import (
 	"io"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostprotocol"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/hostprotocol"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // NativeV2Run executes one documented machine-output CLI protocol. It is

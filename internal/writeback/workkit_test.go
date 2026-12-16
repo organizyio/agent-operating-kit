@@ -3,7 +3,7 @@ package writeback_test
 import (
 	"context"
 	"database/sql"
-	wb "github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
+	wb "github.com/organizyio/agent-operating-kit/internal/writeback"
 	_ "modernc.org/sqlite"
 	"os"
 	"path/filepath"

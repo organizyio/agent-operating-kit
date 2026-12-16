@@ -10,11 +10,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector/milestones"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/deliverybridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/connector/milestones"
+	"github.com/organizyio/agent-operating-kit/internal/deliverybridge"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 // HostControlTrust comes from the operator's protected trust store. The host

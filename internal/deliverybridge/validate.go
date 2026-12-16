@@ -18,7 +18,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 var hashRE = regexp.MustCompile(`^[a-f0-9]{64}$`)

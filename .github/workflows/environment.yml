@@ -1,0 +1,41 @@
+name: environment
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: "1.22.x"
+      - name: Bootstrap clean checkout twice
+        run: |
+          ./scripts/bootstrap.sh --no-hooks
+          ./scripts/bootstrap.sh --no-hooks
+      - name: Verify environment and product checks
+        run: ./scripts/verify-environment.sh --full
+      - name: Check adapters and failure boundaries
+        run: .venv/bin/python -m unittest discover -s tests/environment -v
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build shared development image
+        run: docker build -t agent-environment-check -f .devcontainer/Dockerfile .
+      - name: Exercise container and cloud entry points
+        run: ./scripts/test-container-environment.sh agent-environment-check

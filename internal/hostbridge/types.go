@@ -4,8 +4,8 @@ package hostbridge
 import (
 	"context"
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 const Version = "aok-host-bridge/v1"

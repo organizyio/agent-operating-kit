@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/workflowcheck"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/workflowcheck"
 	jsonschema "github.com/santhosh-tekuri/jsonschema/v6"
 )
 

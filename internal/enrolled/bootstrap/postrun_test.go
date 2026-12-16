@@ -19,13 +19,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/staging"
-	ledger "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/store"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/staging"
+	ledger "github.com/organizyio/agent-operating-kit/internal/runtime/store"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 type postRunTransport func(*http.Request) (*http.Response, error)

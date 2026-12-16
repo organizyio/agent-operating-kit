@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/validate"
+	"github.com/organizyio/agent-operating-kit/internal/validate"
 )
 
 func TestArchivesIncludeMethodologyAndWorkItemCatalogs(t *testing.T) {

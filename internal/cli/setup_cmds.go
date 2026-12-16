@@ -9,10 +9,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/doctor"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/install"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/setup"
+	"github.com/organizyio/agent-operating-kit/internal/doctor"
+	"github.com/organizyio/agent-operating-kit/internal/install"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/setup"
 )
 
 func runClaude(args []string, stdout, stderr io.Writer) (int, error) {

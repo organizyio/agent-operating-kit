@@ -1,7 +1,7 @@
 package store
 
 import (
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"sort"
 )
 

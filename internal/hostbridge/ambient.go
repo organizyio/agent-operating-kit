@@ -3,7 +3,7 @@ package hostbridge
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"github.com/pelletier/go-toml/v2"
 	"sort"
 	"strings"

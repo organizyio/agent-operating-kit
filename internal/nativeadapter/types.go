@@ -6,7 +6,7 @@ package nativeadapter
 import (
 	"encoding/json"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 const BundleVersion = "aok-native-bundle/v1"

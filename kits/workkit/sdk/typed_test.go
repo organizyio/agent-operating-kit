@@ -2,7 +2,7 @@ package sdk
 
 import (
 	"encoding/json"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 	"os"
 	"path/filepath"
 	"testing"

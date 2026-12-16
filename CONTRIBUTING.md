@@ -3,6 +3,13 @@
 Thanks for improving Agent Operating Kit (AOK). This kit is stdlib Python plus
 JSON manifests — keep changes small, validated, and documented.
 
+## Contributor workflow
+
+See [development setup](DEVELOPMENT.md) for the full Go and Python checks.
+Use [Spec Kit](docs/spec-kit.md) for substantial work and update the
+[CLI flows](docs/ux/README.md) when behavior changes. These tools are optional
+for basic kit validation.
+
 ## Prerequisites
 
 - Python 3 (stdlib only; no pip install required for kit validation)
@@ -27,7 +34,7 @@ Release CI builds the Go binary; end users do not need Go or Python.
 
 ### Building the Go CLI locally
 
-Module: `github.com/ArmanAvanesyan/agent-operating-kit`. Main package: `cmd/aok`.
+Module: `github.com/organizyio/agent-operating-kit`. Main package: `cmd/aok`.
 
 ```bash
 go build -o dist/aok ./cmd/aok

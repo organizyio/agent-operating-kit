@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"os"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/toolisolation"
+	"github.com/organizyio/agent-operating-kit/internal/toolisolation"
 )
 
 func main() {

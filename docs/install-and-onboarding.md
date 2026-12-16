@@ -35,8 +35,8 @@ Same-repo manifests (no separate tap/bucket required):
 
 | Channel | Command |
 |---|---|
-| Scoop | `scoop bucket add aok https://github.com/ArmanAvanesyan/agent-operating-kit` then `scoop install aok` |
-| Homebrew | `brew install --formula https://raw.githubusercontent.com/ArmanAvanesyan/agent-operating-kit/main/packaging/homebrew/aok.rb` |
+| Scoop | `scoop bucket add aok https://github.com/organizyio/agent-operating-kit` then `scoop install aok` |
+| Homebrew | `brew install --formula https://raw.githubusercontent.com/organizyio/agent-operating-kit/main/packaging/homebrew/aok.rb` |
 | winget | Manifests under `packaging/winget/`; submit to `microsoft/winget-pkgs` when ready |
 
 Details: [`packaging/README.md`](../packaging/README.md).
@@ -102,7 +102,7 @@ root when needed).
 ## Git Install
 
 ```bash
-git clone https://github.com/ArmanAvanesyan/agent-operating-kit.git
+git clone https://github.com/organizyio/agent-operating-kit.git
 cd agent-operating-kit
 ./scripts/aok codex setup
 ./scripts/aok validate

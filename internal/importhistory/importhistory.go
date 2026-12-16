@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hooks"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/hooks"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 const maxFileBytes = 500_000

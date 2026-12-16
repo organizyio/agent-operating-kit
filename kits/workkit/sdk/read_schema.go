@@ -3,7 +3,7 @@ package sdk
 import (
 	"encoding/json"
 	"errors"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
 	"reflect"
 	"strings"
 )

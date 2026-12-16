@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 func runVersion(args []string, stdout, _ io.Writer) (int, error) {

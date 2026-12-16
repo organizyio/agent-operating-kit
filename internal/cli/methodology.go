@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/methodology"
+	"github.com/organizyio/agent-operating-kit/internal/methodology"
 )
 
 const methodologyMarker = "<!-- AOK methodology scaffold. Edit freely; re-scaffold requires --force. -->"

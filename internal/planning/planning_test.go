@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 func TestValidateAndReadyRequirePinnedArtifactBackedEvidence(t *testing.T) {

@@ -2,9 +2,9 @@ package cli
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 	"io"
 	"time"
 )

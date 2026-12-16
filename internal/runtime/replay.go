@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	ledger "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/store"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	ledger "github.com/organizyio/agent-operating-kit/internal/runtime/store"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 )
 
 var replayID = regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$`)

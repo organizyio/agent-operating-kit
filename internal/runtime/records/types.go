@@ -4,8 +4,8 @@ package records
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 	"time"
 )
 

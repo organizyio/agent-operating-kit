@@ -10,7 +10,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 const Version = "aok-work-system-plan/v1"

@@ -17,7 +17,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 const MaxTransferBytes = verification.MaxCandidateCaptureBytes + 2<<20

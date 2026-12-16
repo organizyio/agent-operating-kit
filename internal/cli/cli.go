@@ -7,7 +7,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 // Run parses argv and dispatches to a subcommand. Returns process exit code.

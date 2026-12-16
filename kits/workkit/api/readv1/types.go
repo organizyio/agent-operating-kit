@@ -4,7 +4,7 @@ package readv1
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 )
 
 const Version = "workkit-read/v1"

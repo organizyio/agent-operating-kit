@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+type: software
+title: "Agent Operating Kit"
+abstract: "A cross-tool kit for agent workflows, packs, roles, hooks and adapters."
+authors:
+  - given-names: Arman
+    family-names: Avanesyan
+repository-code: "https://github.com/organizyio/agent-operating-kit"
+url: "https://github.com/organizyio/agent-operating-kit"
+license: MIT

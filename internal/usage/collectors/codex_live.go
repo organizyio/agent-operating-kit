@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 const codexLiveMaxFrame = 1 << 20

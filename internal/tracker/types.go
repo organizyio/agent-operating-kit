@@ -4,8 +4,8 @@ package tracker
 import (
 	"context"
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 	"time"
 )
 

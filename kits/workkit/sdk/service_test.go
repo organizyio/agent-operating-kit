@@ -5,7 +5,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 	"os"
 	"path/filepath"
 	"strings"

@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/artifacts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/artifacts"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 const uploadTimeout = 30 * time.Second

@@ -4,10 +4,10 @@ import (
 	"io"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hooks"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/importhistory"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/task"
+	"github.com/organizyio/agent-operating-kit/internal/hooks"
+	"github.com/organizyio/agent-operating-kit/internal/importhistory"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/task"
 )
 
 func runTask(args []string, stdout, stderr io.Writer) (int, error) {

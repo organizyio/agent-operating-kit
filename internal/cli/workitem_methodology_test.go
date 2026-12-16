@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/methodology"
+	"github.com/organizyio/agent-operating-kit/internal/methodology"
 )
 
 func TestWorkItemScaffoldHashOwnershipAndValidation(t *testing.T) {

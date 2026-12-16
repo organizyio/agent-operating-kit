@@ -14,8 +14,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/doctor"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/doctor"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 const deliveryLauncher = "scripts/repo-delivery"

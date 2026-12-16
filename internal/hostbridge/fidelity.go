@@ -3,7 +3,7 @@ package hostbridge
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 func configurationFidelity(profile contracts.ExecutionProfile, p Policy) error {

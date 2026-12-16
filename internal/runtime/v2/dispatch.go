@@ -7,12 +7,12 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
-	runtimep7 "github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge/v2"
+	"github.com/organizyio/agent-operating-kit/internal/readiness"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
+	runtimep7 "github.com/organizyio/agent-operating-kit/internal/runtime"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
 )
 
 const Version = "aok-runtime/v2"

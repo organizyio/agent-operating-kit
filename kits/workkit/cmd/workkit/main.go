@@ -3,9 +3,9 @@ package main
 import (
 	"context"
 	"fmt"
-	legacy "github.com/ArmanAvanesyan/agent-operating-kit/integrations/legacy-aok/workkit"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk/command"
+	legacy "github.com/organizyio/agent-operating-kit/integrations/legacy-aok/workkit"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk/command"
 	"os"
 	"os/signal"
 )

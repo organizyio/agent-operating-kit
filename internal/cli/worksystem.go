@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/worksystem"
+	"github.com/organizyio/agent-operating-kit/internal/worksystem"
 )
 
 func runWorkSystem(args []string, stdout, stderr io.Writer) (int, error) {

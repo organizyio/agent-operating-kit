@@ -2,7 +2,7 @@ package selection
 
 import (
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation"
 	"time"
 )
 

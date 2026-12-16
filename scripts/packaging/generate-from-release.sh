@@ -11,7 +11,7 @@ cd "${ROOT_DIR}"
 
 VERSION=""
 DIST_DIR=""
-REPO="ArmanAvanesyan/agent-operating-kit"
+REPO="organizyio/agent-operating-kit"
 OUT_DIR="${ROOT_DIR}/packaging/out"
 TAG=""
 PACKAGE_ID="ArmanAvanesyan.AgentOperatingKit"
