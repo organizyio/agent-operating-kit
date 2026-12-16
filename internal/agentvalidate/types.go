@@ -1,6 +1,6 @@
 package agentvalidate
 
-import "github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+import "github.com/organizyio/agent-operating-kit/internal/contracts"
 
 // Report describes corpus validation. A valid corpus has passed static checks;
 // it is not a readiness or authorization decision.

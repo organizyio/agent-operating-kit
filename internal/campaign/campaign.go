@@ -12,14 +12,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation/replay"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/planning"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/selection"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation/replay"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/planning"
+	"github.com/organizyio/agent-operating-kit/internal/selection"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 const Version = "aok-campaign-proposal/v1"

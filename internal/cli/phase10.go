@@ -3,8 +3,8 @@ package cli
 import (
 	"context"
 	"fmt"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/worksystem"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
+	"github.com/organizyio/agent-operating-kit/internal/worksystem"
 	"io"
 )
 

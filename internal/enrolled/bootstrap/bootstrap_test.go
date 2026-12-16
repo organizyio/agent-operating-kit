@@ -13,13 +13,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	githubcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/github"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/testutil"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	githubcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/github"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/testutil"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 func testConfig(t *testing.T) (string, string, string) {

@@ -11,9 +11,9 @@ import (
 	"path/filepath"
 	"sort"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 )
 
 type Reader struct{}

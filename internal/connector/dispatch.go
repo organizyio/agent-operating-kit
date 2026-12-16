@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/writeback"
 )
 
 // DispatchOnce is the bounded bridge from a durable outbox to an injected writer.

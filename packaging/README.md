@@ -11,8 +11,8 @@ never fails the release.
 
 | Channel | Templates | Same-repo published path | Install (this repo only) |
 |---|---|---|---|
-| Scoop | `scoop/aok.json.tmpl` | `bucket/aok.json` | `scoop bucket add aok https://github.com/ArmanAvanesyan/agent-operating-kit` then `scoop install aok` |
-| Homebrew | `homebrew/aok.rb.tmpl` | `packaging/homebrew/aok.rb` | `brew install --formula https://raw.githubusercontent.com/ArmanAvanesyan/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic `user/tap` deferred) |
+| Scoop | `scoop/aok.json.tmpl` | `bucket/aok.json` | `scoop bucket add aok https://github.com/organizyio/agent-operating-kit` then `scoop install aok` |
+| Homebrew | `homebrew/aok.rb.tmpl` | `packaging/homebrew/aok.rb` | `brew install --formula https://raw.githubusercontent.com/organizyio/agent-operating-kit/main/packaging/homebrew/aok.rb` (classic `user/tap` deferred) |
 | winget | `winget/*.yaml.tmpl` | `packaging/winget/*.yaml` | Keep manifests here; submit a PR to `microsoft/winget-pkgs` when ready |
 
 Regenerate from a published release (or local `dist/release`):

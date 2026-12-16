@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/collectors"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage/collectors"
 )
 
 // ExportUsage converts only explicitly bound host observations into the

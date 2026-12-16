@@ -6,9 +6,9 @@ import (
 	"encoding/json"
 	"errors"
 
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 	"path/filepath"
 	"reflect"
 	"strings"

@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"io"
 	"sort"
 	"strings"

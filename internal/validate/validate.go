@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 // Kit runs the full validation suite and returns error messages (empty = pass).

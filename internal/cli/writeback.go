@@ -9,11 +9,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
+	"github.com/organizyio/agent-operating-kit/internal/connector"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/writeback"
 )
 
 const writebackHelp = `aok writeback replay --scenario FILE --as-of RFC3339 --out NEW [--json]

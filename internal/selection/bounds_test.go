@@ -2,8 +2,8 @@ package selection
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"os"
 	"path/filepath"
 	"testing"

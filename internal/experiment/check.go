@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 var fieldPath = regexp.MustCompile(`^[A-Za-z][A-Za-z0-9_-]*(\.[A-Za-z][A-Za-z0-9_-]*)*$`)

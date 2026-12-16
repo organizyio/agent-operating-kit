@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/cli"
+	"github.com/organizyio/agent-operating-kit/internal/cli"
 )
 
 func main() {

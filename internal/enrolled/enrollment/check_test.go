@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/bootstrap"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/bootstrap"
 )
 
 func put(t *testing.T, root, p string, b []byte) {

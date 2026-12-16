@@ -2,7 +2,7 @@
   "name": "phased-rollout-template",
   "kind": "pack",
   "description": "Project scaffold templates for phased rollouts with CI, deploy docs, and engineering process docs.",
-  "sourceRepo": "ArmanAvanesyan/agent-operating-kit",
+  "sourceRepo": "organizyio/agent-operating-kit",
   "neutralContent": "pack.content.json",
   "supportedTargets": [
     "codex",

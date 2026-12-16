@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentresolve"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/agentresolve"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
 )
 
 func runAgentResolve(args []string, stdout, stderr io.Writer) (int, error) {

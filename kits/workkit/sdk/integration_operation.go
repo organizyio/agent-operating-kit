@@ -3,10 +3,10 @@ package sdk
 import (
 	"context"
 	"errors"
-	i "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/integrationv1"
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	s "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/setupv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	i "github.com/organizyio/agent-operating-kit/kits/workkit/api/integrationv1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	s "github.com/organizyio/agent-operating-kit/kits/workkit/api/setupv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 	"os"
 	"time"
 )

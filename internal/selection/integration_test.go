@@ -15,12 +15,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation/replay"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/selection"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/evaluation/replay"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/selection"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 type fixtureOptions struct {

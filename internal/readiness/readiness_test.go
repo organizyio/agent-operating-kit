@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/testutil"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/testutil"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 func readyTempDir(t *testing.T) string {

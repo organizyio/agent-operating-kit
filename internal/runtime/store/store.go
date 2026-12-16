@@ -17,10 +17,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/staging"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/staging"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 	_ "modernc.org/sqlite"
 )
 

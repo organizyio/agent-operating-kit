@@ -6,10 +6,10 @@ import (
 	"strings"
 	"testing"
 
-	hostv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge/v2"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness"
-	readinessv2 "github.com/ArmanAvanesyan/agent-operating-kit/internal/readiness/v2"
+	hostv2 "github.com/organizyio/agent-operating-kit/internal/hostbridge/v2"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/readiness"
+	readinessv2 "github.com/organizyio/agent-operating-kit/internal/readiness/v2"
 )
 
 type hostVerifier struct{ called bool }

@@ -6,12 +6,12 @@ import (
 	goruntime "runtime"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/pilot"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/selection"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/pilot"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/selection"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // PilotBudgetGuard is installed by the protected coordinator and atomically

@@ -7,9 +7,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/planning"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/planning"
 )
 
 // workflowReport describes static consistency only. Neither declaration nor

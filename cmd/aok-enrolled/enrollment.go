@@ -8,7 +8,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/enrollment"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/enrollment"
 )
 
 // Preparation is offline and available in stock builds. It does not install

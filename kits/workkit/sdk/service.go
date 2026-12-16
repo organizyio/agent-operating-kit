@@ -9,8 +9,8 @@ import (
 	"errors"
 	"sort"
 
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 )
 
 const Version = "0.7.0-review-first-integration-offline"

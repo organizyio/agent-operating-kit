@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 const maxQualificationTurns = 10

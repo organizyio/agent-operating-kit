@@ -14,7 +14,7 @@ Report privately using one of these channels:
 
 1. **GitHub Security Advisories** (preferred): open a private advisory on this
    repository via
-   [Security → Advisories → Report a vulnerability](https://github.com/ArmanAvanesyan/agent-operating-kit/security/advisories/new).
+   [Security → Advisories → Report a vulnerability](https://github.com/organizyio/agent-operating-kit/security/advisories/new).
 2. If advisories are unavailable, contact the maintainer through GitHub:
    [@ArmanAvanesyan](https://github.com/ArmanAvanesyan).
 

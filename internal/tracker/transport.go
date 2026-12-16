@@ -9,8 +9,8 @@ import (
 
 	"errors"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 	"io"
 	"net/http"
 	"net/url"

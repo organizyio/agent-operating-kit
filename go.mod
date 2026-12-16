@@ -1,4 +1,4 @@
-module github.com/ArmanAvanesyan/agent-operating-kit
+module github.com/organizyio/agent-operating-kit
 
 go 1.22
 

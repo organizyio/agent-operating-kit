@@ -10,7 +10,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostprotocol"
+	"github.com/organizyio/agent-operating-kit/internal/hostprotocol"
 	"sort"
 	"strings"
 )

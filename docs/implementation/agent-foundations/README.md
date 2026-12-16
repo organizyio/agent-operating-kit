@@ -86,20 +86,20 @@ workers and one reviewer, with isolated worktrees for concurrent edits.
 
 | Stage | Deliverable | Status |
 |---|---|---|
-| 1 | This reconciliation and [native inventory](native-inventory.md) | Merged: [PR #48](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/48) |
-| 2 | Offline schemas, typed envelope/references, strict parsers, positive/negative fixtures | Merged: [PR #49](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/49) |
-| 3 | Typed models, registries, invocation/context/assignment and reference semantics | Merged: [PR #50](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/50) |
-| 4 | Deterministic resolution, immutable evidence, permission/path protections | Merged: [PR #51](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/51) |
-| 5 | Planning DAG, revisions, traceability, decision results | Merged: [PR #52](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/52) |
-| 6 | Shared native interface, provenance/sidecars, semantic comparison | Merged: [PR #53](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/53) |
-| 7 | OpenCode native adapter | Merged: [PR #54](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/54); project loading verified on 1.18.35 |
-| 8 | Claude Code native adapter | Merged: [PR #55](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/55); project discovery verified |
-| 9 | Codex native adapter | Merged: [PR #56](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/56); registered project loading verified, standalone discovery and invocation unverified |
-| 10 | Cursor native adapter | Merged: [PR #57](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/57); versioned project discovery verified in follow-up evidence |
-| 11 | Gemini native adapter | Merged: [PR #58](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/58); project discovery verified in the follow-up evidence |
-| 12 | OpenClaw native adapter | Merged: [PR #59](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/59); isolated Linux loading verified in follow-up evidence |
-| 13 | Hermes native adapter | Merged: [PR #60](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/60); direct installed CLI profile loading verified; normal launcher selection unverified |
-| 14 | agy native adapter and target registration | Merged: [PR #61](https://github.com/ArmanAvanesyan/agent-operating-kit/pull/61); versioned project discovery verified in follow-up evidence |
+| 1 | This reconciliation and [native inventory](native-inventory.md) | Merged: [PR #48](https://github.com/organizyio/agent-operating-kit/pull/48) |
+| 2 | Offline schemas, typed envelope/references, strict parsers, positive/negative fixtures | Merged: [PR #49](https://github.com/organizyio/agent-operating-kit/pull/49) |
+| 3 | Typed models, registries, invocation/context/assignment and reference semantics | Merged: [PR #50](https://github.com/organizyio/agent-operating-kit/pull/50) |
+| 4 | Deterministic resolution, immutable evidence, permission/path protections | Merged: [PR #51](https://github.com/organizyio/agent-operating-kit/pull/51) |
+| 5 | Planning DAG, revisions, traceability, decision results | Merged: [PR #52](https://github.com/organizyio/agent-operating-kit/pull/52) |
+| 6 | Shared native interface, provenance/sidecars, semantic comparison | Merged: [PR #53](https://github.com/organizyio/agent-operating-kit/pull/53) |
+| 7 | OpenCode native adapter | Merged: [PR #54](https://github.com/organizyio/agent-operating-kit/pull/54); project loading verified on 1.18.35 |
+| 8 | Claude Code native adapter | Merged: [PR #55](https://github.com/organizyio/agent-operating-kit/pull/55); project discovery verified |
+| 9 | Codex native adapter | Merged: [PR #56](https://github.com/organizyio/agent-operating-kit/pull/56); registered project loading verified, standalone discovery and invocation unverified |
+| 10 | Cursor native adapter | Merged: [PR #57](https://github.com/organizyio/agent-operating-kit/pull/57); versioned project discovery verified in follow-up evidence |
+| 11 | Gemini native adapter | Merged: [PR #58](https://github.com/organizyio/agent-operating-kit/pull/58); project discovery verified in the follow-up evidence |
+| 12 | OpenClaw native adapter | Merged: [PR #59](https://github.com/organizyio/agent-operating-kit/pull/59); isolated Linux loading verified in follow-up evidence |
+| 13 | Hermes native adapter | Merged: [PR #60](https://github.com/organizyio/agent-operating-kit/pull/60); direct installed CLI profile loading verified; normal launcher selection unverified |
+| 14 | agy native adapter and target registration | Merged: [PR #61](https://github.com/organizyio/agent-operating-kit/pull/61); versioned project discovery verified in follow-up evidence |
 | 15 | End-to-end, distribution and operator documentation | Implemented in this change; all eight targets now have bounded native scopes; runtime completion remains separate |
 
 For every implementation PR: relevant targeted tests; kit validation; Python

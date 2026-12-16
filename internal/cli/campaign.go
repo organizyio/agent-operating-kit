@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/campaign"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/campaign"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 func runCampaign(args []string, out, errout io.Writer) (int, error) {

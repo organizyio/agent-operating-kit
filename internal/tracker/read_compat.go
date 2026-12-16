@@ -2,7 +2,7 @@ package tracker
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 )
 
 func compatConvert[T any](v any) T {

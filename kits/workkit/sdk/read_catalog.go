@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 	"strings"
 )
 

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
 )
 
 func TestRevisionChainPinsExactPlansPredecessorOrdinalGoalAndBudget(t *testing.T) {

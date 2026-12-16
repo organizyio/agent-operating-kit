@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 // Decode parses bounded, duplicate-free JSON with exact number lexemes.

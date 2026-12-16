@@ -3,7 +3,7 @@ package provision
 import (
 	"context"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
 )
 
 // ActivatedBoundary adds P9's external anti-rollback witness to the P7 journal.

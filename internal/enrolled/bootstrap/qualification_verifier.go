@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/verifier"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/verifier"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 // VerifierConformance is exclusively an operator-enrolled synthetic fixture,

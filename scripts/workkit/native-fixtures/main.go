@@ -6,9 +6,9 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
-	n "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/nativev1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	n "github.com/organizyio/agent-operating-kit/kits/workkit/api/nativev1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 	"os"
 	"path/filepath"
 )

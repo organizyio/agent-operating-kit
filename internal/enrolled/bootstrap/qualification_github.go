@@ -8,12 +8,12 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	githubcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/github"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
+	"github.com/organizyio/agent-operating-kit/internal/connector"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	githubcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/github"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/writeback"
 )
 
 const qualificationGitHubCommentPrefix = "AOK synthetic qualification "

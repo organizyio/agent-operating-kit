@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/collectors"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage/collectors"
 )
 
 const usageFixtureRoot = "../usage/testdata"

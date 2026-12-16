@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 type codexFrameEnvelope struct {

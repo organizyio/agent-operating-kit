@@ -3,17 +3,17 @@
 # SHA256SUMS / index.json.
 class Aok < Formula
   desc "Cross-tool agent operating kit CLI"
-  homepage "https://github.com/ArmanAvanesyan/agent-operating-kit"
+  homepage "https://github.com/organizyio/agent-operating-kit"
   version "0.6.1"
   license "MIT"
 
   on_arm do
-    url "https://github.com/ArmanAvanesyan/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-darwin-arm64"
+    url "https://github.com/organizyio/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-darwin-arm64"
     sha256 "38f1a5b234ee49c7020087f63755cd7ae93bf36d980fc8330d8d63bca9157bda"
   end
 
   on_intel do
-    url "https://github.com/ArmanAvanesyan/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-darwin-amd64"
+    url "https://github.com/organizyio/agent-operating-kit/releases/download/v0.6.1/aok-0.6.1-darwin-amd64"
     sha256 "e2c5ed921708c538e8e35a77c13dfb6eb810be2d390350fe65637a6ddfcc9f70"
   end
 

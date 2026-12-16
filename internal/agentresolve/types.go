@@ -3,8 +3,8 @@ package agentresolve
 import (
 	"encoding/json"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 // Report contains static resolution evidence. A blocked report may include a

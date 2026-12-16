@@ -11,9 +11,9 @@ import (
 	"encoding/hex"
 
 	"errors"
-	i "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/integrationv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	i "github.com/organizyio/agent-operating-kit/kits/workkit/api/integrationv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 	"github.com/santhosh-tekuri/jsonschema/v6"
 	"path/filepath"
 	"strings"

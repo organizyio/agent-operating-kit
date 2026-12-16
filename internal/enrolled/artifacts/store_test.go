@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
 )
 
 func fixtureCandidate(t *testing.T) verification.Candidate {

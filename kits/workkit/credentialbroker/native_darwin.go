@@ -7,9 +7,9 @@ import (
 	"encoding/base64"
 	"encoding/json"
 	"errors"
-	a "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/accessv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/toolchain"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	a "github.com/organizyio/agent-operating-kit/kits/workkit/api/accessv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/toolchain"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 )
 
 type keychainStore struct{ config a.BrokerConfig }

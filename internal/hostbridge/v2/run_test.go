@@ -6,8 +6,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
 )
 
 type testRunner struct{ starts int }

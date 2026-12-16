@@ -17,8 +17,8 @@ import (
 	"strings"
 	"time"
 
-	eval "github.com/ArmanAvanesyan/agent-operating-kit/internal/evaluation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	eval "github.com/organizyio/agent-operating-kit/internal/evaluation"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 const Version = eval.Version

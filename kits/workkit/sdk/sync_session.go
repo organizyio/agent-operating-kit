@@ -3,12 +3,12 @@ package sdk
 import (
 	"context"
 	"errors"
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	s "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/setupv1"
-	y "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/syncv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
-	check "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/setup"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	s "github.com/organizyio/agent-operating-kit/kits/workkit/api/setupv1"
+	y "github.com/organizyio/agent-operating-kit/kits/workkit/api/syncv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
+	check "github.com/organizyio/agent-operating-kit/kits/workkit/internal/setup"
 	"sort"
 	"time"
 )

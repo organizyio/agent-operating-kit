@@ -9,9 +9,9 @@ import (
 	"path"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeparse"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/nativeparse"
 )
 
 const adapterVersion = "claude-subagents-v1"

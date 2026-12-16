@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/decision"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/planning"
+	"github.com/organizyio/agent-operating-kit/internal/decision"
+	"github.com/organizyio/agent-operating-kit/internal/planning"
 )
 
 func runDecision(args []string, stdout, stderr io.Writer) (int, error) {

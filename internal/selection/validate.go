@@ -3,7 +3,7 @@ package selection
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"math/big"
 	"time"
 )

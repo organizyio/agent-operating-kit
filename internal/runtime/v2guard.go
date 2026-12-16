@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
 )
 
 type V2LaunchAdmission func(context.Context, records.Run, records.StepSpec, records.Step, hostbridge.Prepared, hostbridge.Policy, hostbridge.Launch) error

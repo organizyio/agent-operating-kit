@@ -1,7 +1,7 @@
 package command
 
 import (
-	i "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/integrationv1"
+	i "github.com/organizyio/agent-operating-kit/kits/workkit/api/integrationv1"
 	"testing"
 )
 

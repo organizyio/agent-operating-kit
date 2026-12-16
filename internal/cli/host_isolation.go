@@ -6,10 +6,10 @@ import (
 	"io"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/toolisolation"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/toolisolation"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 func hostIsolationCheck(args []string, out io.Writer) (int, error) {

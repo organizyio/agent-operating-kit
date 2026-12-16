@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
 )
 
 func TestNativeJSONCWorkspaceRoundTrip(t *testing.T) {

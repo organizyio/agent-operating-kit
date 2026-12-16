@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 	"os"
 	"path/filepath"
 	"strings"

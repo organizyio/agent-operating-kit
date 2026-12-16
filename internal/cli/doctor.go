@@ -7,8 +7,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/doctor"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/doctor"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 )
 
 func runDoctor(args []string, stdout, _ io.Writer) (int, error) {

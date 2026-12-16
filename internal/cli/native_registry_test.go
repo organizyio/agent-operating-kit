@@ -1,7 +1,7 @@
 package cli
 
 import (
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
 	"testing"
 )
 

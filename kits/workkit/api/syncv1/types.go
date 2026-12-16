@@ -3,9 +3,9 @@ package syncv1
 
 import (
 	"encoding/json"
-	o "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/operationsv1"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	o "github.com/organizyio/agent-operating-kit/kits/workkit/api/operationsv1"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 )
 
 const Version = "workkit-sync/v1"

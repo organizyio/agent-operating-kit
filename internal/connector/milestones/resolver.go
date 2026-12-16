@@ -16,11 +16,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/deliverybridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/verification"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/writeback"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/deliverybridge"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/verification"
+	"github.com/organizyio/agent-operating-kit/internal/writeback"
 )
 
 // CandidateScope pins the execution lineage acceptance must cover.

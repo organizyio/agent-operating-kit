@@ -11,10 +11,10 @@ import (
 	"sort"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/decision"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/experiment"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/decision"
+	"github.com/organizyio/agent-operating-kit/internal/experiment"
 )
 
 func validatePlanningEvidence(r *Report, c *agentvalidate.Corpus, doc agentvalidate.LoadedResource, byKey map[docKey]agentvalidate.LoadedResource) {

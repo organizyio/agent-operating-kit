@@ -3,7 +3,7 @@ package nativev1
 
 import (
 	"encoding/json"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 )
 
 const Version = "workkit-native/v1"

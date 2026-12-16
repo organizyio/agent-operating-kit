@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 const AdapterVersion = "aok-usage-collector/v1"

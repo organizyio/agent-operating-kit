@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 )
 
 // cliTrackerFixtureTransport is deliberately offline and returns only the two

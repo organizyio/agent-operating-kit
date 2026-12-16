@@ -2,8 +2,8 @@ package campaign
 
 import (
 	"encoding/json"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/selection"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/selection"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 	"testing"
 	"time"
 )

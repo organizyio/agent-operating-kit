@@ -12,9 +12,9 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentresolve"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/agentresolve"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 func prepareHostCLIInput(t *testing.T) (string, string, string, hostbridge.Prepared) {

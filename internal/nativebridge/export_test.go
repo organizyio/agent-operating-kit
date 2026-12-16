@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/codex"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/openclaw"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapters/opencode"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapters/codex"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapters/openclaw"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapters/opencode"
 )
 
 func fixture(t *testing.T) string {

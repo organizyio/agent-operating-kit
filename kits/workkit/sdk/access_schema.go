@@ -2,7 +2,7 @@ package sdk
 
 import (
 	"errors"
-	a "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/accessv1"
+	a "github.com/organizyio/agent-operating-kit/kits/workkit/api/accessv1"
 	"reflect"
 )
 

@@ -2,7 +2,7 @@ package tracker
 
 import (
 	"context"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 )
 
 func Provider(n string) (Adapter, error) {

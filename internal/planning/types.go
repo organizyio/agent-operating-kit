@@ -1,6 +1,6 @@
 package planning
 
-import "github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+import "github.com/organizyio/agent-operating-kit/internal/contracts"
 
 // Report separates malformed contract corpora from plans blocked on current
 // evidence. It never dispatches work or claims execution success.

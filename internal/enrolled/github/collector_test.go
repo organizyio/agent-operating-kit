@@ -5,13 +5,14 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"strings"
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/connector/providers"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/tracker"
+	"github.com/organizyio/agent-operating-kit/internal/connector/providers"
+	"github.com/organizyio/agent-operating-kit/internal/tracker"
 )
 
 type testBroker struct {
@@ -164,5 +165,24 @@ func TestGHCommandOutputAndCancellationAreBounded(t *testing.T) {
 	}
 	if time.Since(started) > 2*time.Second {
 		t.Fatal("gh process group did not stop promptly after cancellation")
+	}
+}
+
+func TestBoundedProcessDrainsFastExit(t *testing.T) {
+	if !processGroupSupported() {
+		t.Skip("requires process groups")
+	}
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+	defer cancel()
+	for i := 0; i < 32; i++ {
+		cmd := exec.CommandContext(ctx, "/bin/sh", "-c", "printf complete")
+		if err := configureProcessGroup(cmd); err != nil {
+			t.Fatal(err)
+		}
+		cmd.WaitDelay = 100 * time.Millisecond
+		got, capped, err := runBoundedProcess(ctx, cmd, len("complete"))
+		if err != nil || capped || string(got) != "complete" {
+			t.Fatalf("iteration %d: bytes=%d capped=%v err=%v", i, len(got), capped, err)
+		}
 	}
 }

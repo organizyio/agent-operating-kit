@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/validate"
+	"github.com/organizyio/agent-operating-kit/internal/validate"
 )
 
 func runValidate(args []string, stdout, _ io.Writer) (int, error) {

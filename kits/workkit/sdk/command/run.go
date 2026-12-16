@@ -10,8 +10,8 @@ import (
 	"io"
 	"strings"
 
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/sdk"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/sdk"
 )
 
 const help = `WorkKit P1 offline commands (P2 read commands are opt-in):

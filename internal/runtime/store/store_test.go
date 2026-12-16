@@ -13,10 +13,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/records"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/runtime/staging"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/records"
+	"github.com/organizyio/agent-operating-kit/internal/runtime/staging"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 )
 
 func fixture(t *testing.T) (*Store, context.Context, time.Time) {

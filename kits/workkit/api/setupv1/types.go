@@ -4,9 +4,9 @@ package setupv1
 
 import (
 	"encoding/json"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/readsource"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/readsource"
 )
 
 const Version = "workkit-setup/v1"

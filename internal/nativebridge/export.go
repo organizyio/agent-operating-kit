@@ -6,9 +6,9 @@ import (
 	"bytes"
 	"encoding/json"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentresolve"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/nativeadapter"
+	"github.com/organizyio/agent-operating-kit/internal/agentresolve"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/nativeadapter"
 )
 
 func Export(engine *nativeadapter.Engine, target, scope, assignment, root string, extra []nativeadapter.Control) ([]nativeadapter.File, nativeadapter.Bundle, nativeadapter.Report) {

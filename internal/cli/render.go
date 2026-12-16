@@ -4,8 +4,8 @@ import (
 	"io"
 	"strings"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/kit"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/render"
+	"github.com/organizyio/agent-operating-kit/internal/kit"
+	"github.com/organizyio/agent-operating-kit/internal/render"
 )
 
 func runRender(args []string, stdout, stderr io.Writer) (int, error) {

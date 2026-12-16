@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 const testClaudeSession = "550e8400-e29b-41d4-a716-446655440000"

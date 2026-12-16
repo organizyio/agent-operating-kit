@@ -11,14 +11,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/authority"
-	codexcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/codex"
-	githubcollector "github.com/ArmanAvanesyan/agent-operating-kit/internal/enrolled/github"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/evidence"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostbridge"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
-	accounting "github.com/ArmanAvanesyan/agent-operating-kit/internal/usage/store"
+	"github.com/organizyio/agent-operating-kit/internal/enrolled/authority"
+	codexcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/codex"
+	githubcollector "github.com/organizyio/agent-operating-kit/internal/enrolled/github"
+	"github.com/organizyio/agent-operating-kit/internal/evidence"
+	"github.com/organizyio/agent-operating-kit/internal/hostbridge"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
+	accounting "github.com/organizyio/agent-operating-kit/internal/usage/store"
 )
 
 const QualificationVersion = "aok-qualification-bootstrap/v1"

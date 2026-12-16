@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/modelcatalog"
+	"github.com/organizyio/agent-operating-kit/internal/modelcatalog"
 )
 
 const fakeClaudeSession = "00000000-0000-4000-8000-000000000001"

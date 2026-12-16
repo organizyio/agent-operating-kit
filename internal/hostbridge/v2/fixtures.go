@@ -3,7 +3,7 @@ package v2
 import (
 	"errors"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/hostdriver"
+	"github.com/organizyio/agent-operating-kit/internal/hostdriver"
 )
 
 const FixtureQualificationVersion = "aok-host-fixture-qualification/v1"

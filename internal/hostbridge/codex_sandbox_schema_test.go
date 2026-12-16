@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 	"github.com/santhosh-tekuri/jsonschema/v6"
 )
 

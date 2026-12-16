@@ -5,10 +5,10 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	s "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/setupv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
-	check "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/setup"
+	s "github.com/organizyio/agent-operating-kit/kits/workkit/api/setupv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
+	check "github.com/organizyio/agent-operating-kit/kits/workkit/internal/setup"
 	"strings"
 )
 

@@ -3,9 +3,9 @@ package operationsv1
 
 import (
 	"encoding/json"
-	r "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/readv1"
-	s "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/setupv1"
-	api "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/v1alpha1"
+	r "github.com/organizyio/agent-operating-kit/kits/workkit/api/readv1"
+	s "github.com/organizyio/agent-operating-kit/kits/workkit/api/setupv1"
+	api "github.com/organizyio/agent-operating-kit/kits/workkit/api/v1alpha1"
 )
 
 const Version = "workkit-operations/v1"

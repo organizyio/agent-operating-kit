@@ -2,7 +2,7 @@
   "name": "ship-pipeline",
   "kind": "pack",
   "description": "PR ship workflow, CI recovery skill, and CI fixer agent instructions.",
-  "sourceRepo": "ArmanAvanesyan/agent-operating-kit",
+  "sourceRepo": "organizyio/agent-operating-kit",
   "neutralContent": "pack.content.json",
   "supportedTargets": [
     "codex",

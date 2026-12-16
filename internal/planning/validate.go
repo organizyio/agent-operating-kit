@@ -11,8 +11,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/agentvalidate"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/contracts"
+	"github.com/organizyio/agent-operating-kit/internal/agentvalidate"
+	"github.com/organizyio/agent-operating-kit/internal/contracts"
 )
 
 // Validate runs closed-schema/reference validation followed by planning graph

@@ -4,9 +4,9 @@ import (
 	"context"
 	"encoding/base64"
 	"errors"
-	a "github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/api/accessv1"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/auth"
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/internal/engine"
+	a "github.com/organizyio/agent-operating-kit/kits/workkit/api/accessv1"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/auth"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/internal/engine"
 	"sort"
 	"time"
 )

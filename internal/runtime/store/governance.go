@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/methodology"
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/usage"
+	"github.com/organizyio/agent-operating-kit/internal/methodology"
+	"github.com/organizyio/agent-operating-kit/internal/usage"
 )
 
 // EnableGovernance adds opt-in projections to the P7 journal. It neither alters

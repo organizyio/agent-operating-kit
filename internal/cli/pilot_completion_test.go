@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/internal/operations"
+	"github.com/organizyio/agent-operating-kit/internal/operations"
 )
 
 func TestCompletionCLIKeepsQualificationAndEffectsBlocked(t *testing.T) {

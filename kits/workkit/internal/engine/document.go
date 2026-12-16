@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/ArmanAvanesyan/agent-operating-kit/kits/workkit/schemas"
+	"github.com/organizyio/agent-operating-kit/kits/workkit/schemas"
 	"github.com/santhosh-tekuri/jsonschema/v6"
 )
 

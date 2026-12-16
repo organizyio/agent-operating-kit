@@ -4,7 +4,6 @@ package github
 
 import (
 	"context"
-	"io"
 	"os/exec"
 	"syscall"
 )
@@ -20,11 +19,11 @@ func killProcessGroup(cmd *exec.Cmd) {
 	}
 }
 func runBoundedProcess(ctx context.Context, cmd *exec.Cmd, limit int) ([]byte, bool, error) {
-	stdout, err := cmd.StdoutPipe()
-	if err != nil {
-		return nil, false, err
-	}
-	if err = cmd.Start(); err != nil {
+	// Let os/exec own the copy so Wait drains stdout before closing the pipe.
+	// The caller sets WaitDelay to bound pipes held open by descendants.
+	output := limitedBuffer{limit: limit}
+	cmd.Stdout = &output
+	if err := cmd.Start(); err != nil {
 		return nil, false, err
 	}
 	finished := make(chan struct{})
@@ -35,16 +34,8 @@ func runBoundedProcess(ctx context.Context, cmd *exec.Cmd, limit int) ([]byte, b
 		case <-finished:
 		}
 	}()
-	var output limitedBuffer
-	output.limit = limit
-	copyDone := make(chan error, 1)
-	go func() { _, e := io.Copy(&output, stdout); copyDone <- e }()
 	waitErr := cmd.Wait()
 	close(finished)
 	killProcessGroup(cmd)
-	copyErr := <-copyDone
-	if waitErr == nil && copyErr != nil {
-		waitErr = copyErr
-	}
 	return append([]byte(nil), output.Bytes()...), output.err != nil, waitErr
 }
